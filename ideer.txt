@@ -27,3 +27,5 @@
 -en pibe. 
 
 -komplet kasse til radar inkl raspberry pi og batteri sådan man kan tage den med udenfor. 
+
+-ølbambse til øb. 
